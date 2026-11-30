@@ -1,0 +1,2 @@
+# MCUBED__MARX_MATHEMATIX_MANIX__public
+Marxism and Mathematics
